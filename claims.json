@@ -31,7 +31,7 @@
     "reexecuted_for_this_version": false
   },
   "human_peer_review": false,
-  "publication_status": "Local publication candidate; no public release or DOI assigned",
+  "publication_status": "Article v1.2 published in package v1.0.0 on 2026-11-05; package DOI 10.5281/zenodo.23965866. Subsequent metadata supplements are unreleased; see CHANGELOG.md.",
   "not_claimed": [
     "finite-eta optimizer existence or uniqueness",
     "optimal remainder rate",

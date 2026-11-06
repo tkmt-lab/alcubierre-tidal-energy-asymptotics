@@ -158,10 +158,10 @@
       "input_commit": "815aebd1c03f8cb108030bf7fb73751021237969",
       "input_source": "studies/R036/paper-v1.1-2026-10-27/claims.json",
       "input_sha256": "a019dbe90707be24435a6b4d21e84439453886037751180ff2e716fb44c74011",
-      "exported_sha256": "e3661c3cef6bfad15b7952ccd3377f4b3a66458156fc37b4f1575af2ae7f748a",
-      "exported_bytes": 2518,
+      "exported_sha256": "60bd22fce59401f8305b492220e5d9e8c03d1df4fc05eb9c373772c486d2520c",
+      "exported_bytes": 2614,
       "byte_identical": false,
-      "transformation": "Update candidate version/status, statement strength and evidence links. Add exclusions for identifying the Eulerian slice integral with ADM mass and extending the bound beyond the specified profile and shift class."
+      "transformation": "Update candidate version/status, statement strength and evidence links. Add exclusions for identifying the Eulerian slice integral with ADM mass and extending the bound beyond the specified profile and shift class. Post-release supplement: update publication status and distinguish the published package from unreleased metadata changes; scientific claim fields unchanged."
     },
     {
       "path": "cite-check.json",
@@ -209,5 +209,14 @@
     "lean_historical_result": "Lean 4.35.0 / mathlib v4.35.0; no new run"
   },
   "assurance": "Analytic proof; finite computational corroboration; weaker L1 statement only; no human peer review",
-  "operation_scope": "Local candidate only; no push, public release, external repository creation or DOI assignment"
+  "operation_scope": "Local candidate only; no push, public release, external repository creation or DOI assignment",
+  "post_release_supplement": {
+    "status": "Unreleased metadata supplement; no version increment or publication",
+    "base_package_commit": "7a6656b21d528c0309733aa9ed6a69a4b269de74",
+    "published_package_version": "1.0.0",
+    "article_version": "1.2",
+    "published_package_url": "https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/releases/tag/v1.0.0",
+    "published_package_doi": "10.5281/zenodo.23965866",
+    "scope": "Publication and citation metadata only; the original preparation fields above describe the historical candidate."
+  }
 }

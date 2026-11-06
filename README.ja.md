@@ -1,5 +1,7 @@
 # 有限幅のAlcubierre形状に対するEulerian潮汐制約とエネルギーの一次補正
 
+公開一式：[v1.0.0](https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/releases/tag/v1.0.0)（2026年11月5日）。本文の版は **1.2**。一式の版DOI：[10.5281/zenodo.23965866](https://doi.org/10.5281/zenodo.23965866)。
+
 [English](README.md)
 
 指定したAlcubierre計量で、単調なC²の半径方向形状が両端で内外の定数領域に滑らかにつながるクラスに限り、有限幅の壁に許す潮汐の上限を大きくすると、負のEulerianエネルギーの大きさの下限は調和形状の値に近づく。この論文では、その近づき方の一次係数を求めた。
@@ -10,7 +12,7 @@
 \quad\text{（}R\in[3/2,3]\text{について一様）}.
 \]
 
-[論文（9ページ）](paper.pdf)、[LaTeX原稿](paper.tex)、[主張の一覧](claims.json)を収録する。**v1.2**は2026年10月27日に整えた公開候補で、公開リリースとDOIは未発行。repo名の案は **`alcubierre-tidal-energy-asymptotics`**。
+[論文（9ページ）](paper.pdf)、[LaTeX原稿](paper.tex)、[主張の一覧](claims.json)を収録する。一式は[公開repo](https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics)にある。上のDOIは公開済みの一式v1.0.0を指す。その後のメタデータ補足は[CHANGELOG.md](CHANGELOG.md)のUnreleasedに記す。
 
 ## 対象と結果
 
@@ -37,6 +39,10 @@ python3 -B check_all.py
 **LeanはL1（主張文のみ）**。付属ファイルは、誤差定数を存在量化した、定理1より弱い帰結を記述する。以前の型検査は成功しているが、証明項はなく、具体的定数5・61000や計量から行列への導出も形式化していない。ファイルは以前と同一であり、今回再実行した記録ではない。AIによる点検は受けているが、**人間の専門家による査読は未実施**。[検証記録](VERIFICATION-RECORD.md)に根拠と限界をまとめた。
 
 結果の範囲は指定した計量・半径方向の形状クラス・観測者・電気部分のノルムに限る。他の曲率成分や観測者の測定値、物質としての実現可能性、量子不等式、安定性、エネルギー条件の成立は結論しない。網羅的な新規性や優先権も主張しない。
+
+## 引用
+
+本文の引用は Tatsuhiko Takimoto (2026), *Sharp first-order energy correction under an Eulerian tidal bound for finite-wall Alcubierre profiles*, version 1.2 とし、[公開commitに固定したPDF](https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/blob/7a6656b21d528c0309733aa9ed6a69a4b269de74/paper.pdf)を参照できる。付属の一式は[release v1.0.0](https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/releases/tag/v1.0.0)、DOI [10.5281/zenodo.23965866](https://doi.org/10.5281/zenodo.23965866)で指定する。機械可読の本文の引用情報は[CITATION.cff](CITATION.cff)にある。
 
 ## 先行研究への感謝とライセンス
 

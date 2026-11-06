@@ -1,5 +1,7 @@
 # Sharp first-order energy correction under an Eulerian tidal bound for finite-wall Alcubierre profiles
 
+Published package: [v1.0.0](https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/releases/tag/v1.0.0), 5 November 2026; article version **1.2**. Package DOI: [10.5281/zenodo.23965866](https://doi.org/10.5281/zenodo.23965866).
+
 [日本語](README.ja.md)
 
 For a fixed finite radial wall in the specified Alcubierre metric, within the class of monotone C² radial profiles smoothly matched to the constant interior and exterior at both boundaries, the paper determines how the least negative Eulerian energy magnitude approaches its harmonic floor as the permitted tidal norm increases. The first correction has the explicit coefficient
@@ -10,7 +12,7 @@ For a fixed finite radial wall in the specified Alcubierre metric, within the cl
 \quad\text{uniformly for }R\in[3/2,3].
 \]
 
-Read the [nine-page paper](paper.pdf), [LaTeX source](paper.tex), and [precise claims](claims.json). Version **1.2** is a local publication candidate prepared on 27 October 2026. No public release or DOI has been assigned. The proposed repository name is **`alcubierre-tidal-energy-asymptotics`**.
+Read the [nine-page paper](paper.pdf), [LaTeX source](paper.tex), and [precise claims](claims.json). The [public repository](https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics) hosts the reproducibility package. The DOI above identifies the published v1.0.0 package; subsequent metadata supplements are listed under Unreleased in [CHANGELOG.md](CHANGELOG.md).
 
 ## What is bounded
 
@@ -37,6 +39,10 @@ The uniform theorem has an analytic proof. Finite computations corroborate formu
 **Lean level L1:** the supplied file defines a weaker consequence of Theorem 1 with existential error constants. It was type-checked previously; it is not a proof, does not contain the explicit constants 5 and 61000, and does not formalize the metric-to-matrix derivation. The unchanged file's prior result is retained, not presented as a new run. The work has received AI review but **no human expert peer review**. [VERIFICATION-RECORD.md](VERIFICATION-RECORD.md) states the checks and their limits.
 
 The result concerns this metric, radial profile class, observer, and electric Riemann norm. It does not establish bounds on other curvature components or other observers' measurements, matter realizability, quantum inequalities, stability, or satisfaction of energy conditions. No exhaustive novelty or priority claim is made.
+
+## Citation
+
+For the article, cite Tatsuhiko Takimoto (2026), *Sharp first-order energy correction under an Eulerian tidal bound for finite-wall Alcubierre profiles*, version 1.2, [PDF at the published commit](https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/blob/7a6656b21d528c0309733aa9ed6a69a4b269de74/paper.pdf). For the accompanying package, cite [release v1.0.0](https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/releases/tag/v1.0.0), DOI [10.5281/zenodo.23965866](https://doi.org/10.5281/zenodo.23965866). Machine-readable article metadata is in [CITATION.cff](CITATION.cff).
 
 ## Attribution and license
 

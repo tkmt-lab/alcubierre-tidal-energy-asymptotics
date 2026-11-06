@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the article and its reproducibility package."
+message: "Please cite article version 1.2 and its published package v1.0.0; see README.md for the package DOI."
 title: "Sharp first-order energy correction under an Eulerian tidal bound for finite-wall Alcubierre profiles"
 version: "1.2"
 type: software
+url: "https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/releases/tag/v1.0.0"
+repository-code: "https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics"
 authors:
   - family-names: Takimoto
     given-names: Tatsuhiko
@@ -18,3 +20,4 @@ preferred-citation:
       given-names: Tatsuhiko
   version: "1.2"
   year: 2026
+  url: "https://github.com/tkmt-lab/alcubierre-tidal-energy-asymptotics/blob/7a6656b21d528c0309733aa9ed6a69a4b269de74/paper.pdf"
